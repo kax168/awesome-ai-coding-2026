@@ -45,6 +45,7 @@
 - **[Diffblue Cover](https://www.diffblue.com)** - AI-powered unit test generation
 - **[Testim](https://www.testim.io)** - AI-based test automation
 - **[Launchable](https://www.launchableinc.com)** - ML-powered test optimization
+- **[agenttrace](https://github.com/luoyuctl/agenttrace)** - Local TUI for inspecting AI coding agent cost, token usage, latency, and failures
 
 ## 💻 AI-Powered IDEs
 
